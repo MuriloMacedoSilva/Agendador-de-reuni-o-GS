@@ -1,0 +1,1 @@
+para o funcionamento do código importante instar as bibliotecas oracledb: "pip install oracledb" no seu terminal;
